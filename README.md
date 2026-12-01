@@ -1,14 +1,20 @@
-CIT 140 Portfolio
+# CIT 140 Portfolio
 
-This repository contains my CIT 140 coursework and portfolio artifacats from Weeks 1-9. 
+This repository contains my CIT 140 coursework and portfolio artifacts.
 
-# Week 9 — Proposed archive service design
+## Week 9 - Proposed Archive Service Design
 
-Replace Lastname_Firstname and test every link after pushing. Keep earlier weekly links.
-
-- [Client design PDF](https://github.com/laceymerced/CIT140-Week-1/blob/main/Week09/Artifact/Merced_Lacey_CIT140_Week09_Design.drawio.pdf)
-- [Editable source](https://https://github.com/laceymerced/CIT140-Week-1/blob/main/Week09/Artifact/Merced_Lacey_CIT140_Week09_Design.drawio)
-- [Mission Receipt](https://github.com/laceymerced/CIT140-Week-1/blob/main/Week09/Receipt/Week09_Mission_Receipt.pdf)
+- [Client Design PDF](Week09/Artifact/Merced_Lacey_CIT140_Week09_Design.drawio.pdf)
+- [Editable Design Source](Week09/Artifact/Merced_Lacey_CIT140_Week09_Design.drawio)
+- [Mission Receipt](Week09/Receipt/Week09_Mission_Receipt.pdf)
 
 This is a proposal for the Clockwork Archive of Orison Keep, not a deployed system.
 
+## Week 10-11 - Safeguards & Acceptance Testing
+
+- [Editable Client Packet](Week10-11/Artifact/Merced_Lacey_CIT140_Design_Review.html)
+- [Client Review PDF](Week10-11/Artifact/Merced_Lacey_CIT140_Design_Review.pdf)
+- [Marked Design Source](Week10-11/Artifact/Merced_Lacey_CIT140_Week10-11_Safeguards.drawio)
+- [Week 9 Baseline Design](Week09/Artifact/Merced_Lacey_CIT140_Week09_Design.drawio)
+
+The Week 10-11 packet includes the four risk and safeguard cards, six acceptance tests, four recorded design reviews, and retained-control evidence.
