@@ -18,3 +18,10 @@ This is a proposal for the Clockwork Archive of Orison Keep, not a deployed syst
 - [Week 9 Baseline Design](Week09/Artifact/Merced_Lacey_CIT140_Week09_Design.drawio)
 
 The Week 10-11 packet includes the four risk and safeguard cards, six acceptance tests, four recorded design reviews, and retained-control evidence.
+
+## Final - First Trial Plan
+
+- [Editable First Trial Plan](Final%20-%20First%20Trial%20Plan/Artifact/Merced_Lacey_CIT140_First_Trial_Plan.html)
+- [First Trial Plan PDF](Final%20-%20First%20Trial%20Plan/Artifact/Merced_Lacey_CIT140_First_Trial_Plan.pdf)
+
+The First Trial Plan includes the five required responses for the proposed archive system trial.
