@@ -23,4 +23,7 @@ The Week 10-11 packet includes the four risk and safeguard cards, six acceptance
 
 - [Editable First Trial Plan](First%20Trial%20Plan/Artifact/Merced_Lacey_CIT140_First_Trial_Plan.html)
 - [First Trial Plan PDF](First%20Trial%20Plan/Artifact/Merced_Lacey_CIT140_First_Trial_Plan.pdf)
+
 The First Trial Plan includes the five required responses for the proposed archive system trial.
+
+**Note:** The editable HTML file is included, but the browser save function did not preserve my personalized responses. Troubleshooting was conducted. Pending discord help. The completed responses are available in the PDF version linked above.
